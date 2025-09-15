@@ -72,18 +72,4 @@ public class MainActivity extends AppCompatActivity {
 
         notificationManager.notify(1, notification);
     }
-
-    @Override
-    public void onRequestPermissionsResult(int requestCode,
-                                           @NonNull String[] permissions,
-                                           @NonNull int[] grantResults) {
-        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
-        if (requestCode == REQ_POST_NOTI) {
-            if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
-                showNotification();
-            } else {
-                // 使用者拒絕就不發通知；需要的話可在此提示
-            }
-        }
-    }
 }
