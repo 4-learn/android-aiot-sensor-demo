@@ -17,6 +17,5 @@
         android:id="@+id/btnDetect"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Run YOLO" />
-
+        android:text="拍照辨識" />
 </LinearLayout>
